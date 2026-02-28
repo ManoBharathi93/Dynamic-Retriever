@@ -76,7 +76,7 @@ To replicate this experiment and explore the code:
 
 1.  **Clone the Repository (if applicable)**:
     ```bash
-    git clone [<your-repo-link>](https://github.com/ManoBharathi93/Dynamic-Retriever)
+    git clone https://github.com/ManoBharathi93/Dynamic-Retriever
     cd Dynamic-Retriever
     ```
 2.  **Open in Google Colab**: Upload the `.ipynb` file to Google Colab or open it directly if it's hosted.
